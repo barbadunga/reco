@@ -1,0 +1,38 @@
+[project]
+name = "local-reco"
+version = "0.1.0"
+description = "Local OpenOneRec feasibility experiments; M0 hardware gate"
+requires-python = ">=3.12,<3.13"
+dependencies = [
+  "accelerate==1.7.0",
+  "huggingface-hub==0.31.4",
+  "numpy==2.2.6",
+  "psutil==7.0.0",
+  "pydantic==2.11.5",
+  "safetensors==0.5.3",
+  "torch==2.7.1",
+  "transformers==4.51.3",
+]
+
+[dependency-groups]
+dev = ["pytest==8.3.5", "ruff==0.11.13"]
+
+[tool.uv.sources]
+torch = [{ index = "pytorch-cu128", marker = "sys_platform == 'linux'" }]
+
+[[tool.uv.index]]
+name = "pytorch-cu128"
+url = "https://download.pytorch.org/whl/cu128"
+explicit = true
+
+[tool.pytest.ini_options]
+pythonpath = ["."]
+testpaths = ["tests"]
+markers = ["assets: requires explicitly downloaded official tokenizer assets"]
+
+[tool.ruff]
+target-version = "py312"
+line-length = 100
+
+[tool.ruff.lint]
+select = ["E4", "E7", "E9", "F"]

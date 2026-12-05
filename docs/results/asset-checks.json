@@ -1,0 +1,57 @@
+{
+  "vocabulary": {
+    "atomic_sid_tokens": 24578,
+    "min_id": 151669,
+    "max_id": 176246
+  },
+  "official_example_sid_token_ids": [
+    176245,
+    152009,
+    166427,
+    173656,
+    176246
+  ],
+  "codebook_shape": [
+    3,
+    8192,
+    4096
+  ],
+  "synthetic_probe_sids": [
+    "<|sid_begin|><s_a_4366><s_b_1449><s_c_206><|sid_end|>",
+    "<|sid_begin|><s_a_4735><s_b_7438><s_c_3537><|sid_end|>",
+    "<|sid_begin|><s_a_4366><s_b_1449><s_c_206><|sid_end|>",
+    "<|sid_begin|><s_a_4366><s_b_1449><s_c_2855><|sid_end|>"
+  ],
+  "synthetic_probe_token_ids": [
+    [
+      176245,
+      156035,
+      161310,
+      168259,
+      176246
+    ],
+    [
+      176245,
+      156404,
+      167299,
+      171590,
+      176246
+    ],
+    [
+      176245,
+      156035,
+      161310,
+      168259,
+      176246
+    ],
+    [
+      176245,
+      156035,
+      161310,
+      170908,
+      176246
+    ]
+  ],
+  "chat_template_sha256": "a55ee1b1660128b7098723e0abcd92caa0788061051c62d51cbe87d9cf1974d8",
+  "new_clothing_transfer_validated": false
+}

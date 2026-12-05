@@ -1,0 +1,23 @@
+{
+  "verified_metadata_on": "2026-12-05",
+  "runtime_validation": "pending target Ubuntu/CUDA execution",
+  "onerec": {
+    "repo": "OpenOneRec/OneRec-1.7B-pro",
+    "revision": "5dc1b097ab8194f48f14730e5400a276a22f4ca1",
+    "license": "Apache-2.0"
+  },
+  "item_tokenizer": {
+    "repo": "OpenOneRec/OneRec-tokenizer",
+    "revision": "4d4af6dc84df3442ee659825eeebf71c10e997e9",
+    "license": "Unspecified in repository metadata; clarification required before redistribution"
+  },
+  "embedding": {
+    "repo": "Qwen/Qwen3-Embedding-8B",
+    "revision": "1d8ad4ca9b3dd8059ad90a75d4983776a23d44af",
+    "license": "Apache-2.0"
+  },
+  "upstream": {
+    "onerec_commit": "a969edcadd579a06c1966ae1db5984e02f48beff",
+    "hermes_commit": "57c0bb88aaa5ab828ec8cf037de440110faa801a"
+  }
+}

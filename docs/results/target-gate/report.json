@@ -1,0 +1,100 @@
+{
+  "started_at": "2026-12-05T18:09:35.734506+00:00",
+  "status": "blocked_or_failed",
+  "config": {
+    "data_dir": "data",
+    "device": "cuda",
+    "embedding_gpu_gib": 10,
+    "embedding_cpu_gib": 20,
+    "max_input_tokens": 2048,
+    "embedding_batch_size": 1,
+    "scoring_batch_size": 4,
+    "max_new_tokens": 256,
+    "seed": 42,
+    "variant": "text",
+    "score_sid_boundaries": true,
+    "prompt_variants": [
+      "intent_en",
+      "intent_zh",
+      "history_en"
+    ]
+  },
+  "models": {
+    "verified_metadata_on": "2026-12-05",
+    "runtime_validation": "pending target Ubuntu/CUDA execution",
+    "onerec": {
+      "repo": "OpenOneRec/OneRec-1.7B-pro",
+      "revision": "5dc1b097ab8194f48f14730e5400a276a22f4ca1",
+      "license": "Apache-2.0"
+    },
+    "item_tokenizer": {
+      "repo": "OpenOneRec/OneRec-tokenizer",
+      "revision": "4d4af6dc84df3442ee659825eeebf71c10e997e9",
+      "license": "Unspecified in repository metadata; clarification required before redistribution"
+    },
+    "embedding": {
+      "repo": "Qwen/Qwen3-Embedding-8B",
+      "revision": "1d8ad4ca9b3dd8059ad90a75d4983776a23d44af",
+      "license": "Apache-2.0"
+    },
+    "upstream": {
+      "onerec_commit": "a969edcadd579a06c1966ae1db5984e02f48beff",
+      "hermes_commit": "57c0bb88aaa5ab828ec8cf037de440110faa801a"
+    }
+  },
+  "environment": {
+    "platform": "macOS-26.6.2-arm64-arm-64bit",
+    "python": "3.12.9",
+    "ram_total_bytes": 25769803776,
+    "ram_available_bytes": 6900301824,
+    "cuda_available": false,
+    "torch_cuda_build": null,
+    "torch_arch_list": [],
+    "models": {
+      "verified_metadata_on": "2026-12-05",
+      "runtime_validation": "pending target Ubuntu/CUDA execution",
+      "onerec": {
+        "repo": "OpenOneRec/OneRec-1.7B-pro",
+        "revision": "5dc1b097ab8194f48f14730e5400a276a22f4ca1",
+        "license": "Apache-2.0"
+      },
+      "item_tokenizer": {
+        "repo": "OpenOneRec/OneRec-tokenizer",
+        "revision": "4d4af6dc84df3442ee659825eeebf71c10e997e9",
+        "license": "Unspecified in repository metadata; clarification required before redistribution"
+      },
+      "embedding": {
+        "repo": "Qwen/Qwen3-Embedding-8B",
+        "revision": "1d8ad4ca9b3dd8059ad90a75d4983776a23d44af",
+        "license": "Apache-2.0"
+      },
+      "upstream": {
+        "onerec_commit": "a969edcadd579a06c1966ae1db5984e02f48beff",
+        "hermes_commit": "57c0bb88aaa5ab828ec8cf037de440110faa801a"
+      }
+    },
+    "versions": {
+      "torch": "2.7.1",
+      "transformers": "4.51.3",
+      "accelerate": "1.7.0",
+      "huggingface-hub": "0.31.4",
+      "numpy": "2.2.6"
+    },
+    "ollama_installed": false,
+    "weight_estimates_gib_not_measurements": {
+      "onerec_bf16": 3.17,
+      "embedding_bf16": 14.9
+    },
+    "hermes_minimum_context_tokens": 64000,
+    "target_hardware_validated": false,
+    "cuda_kernel_smoke": "not run: no CUDA device"
+  },
+  "m0_complete": false,
+  "semantic_transfer_verdict": "not evaluated",
+  "catalog_sha256": "b67a1620591354a4b03b5b9dd8ab3f2b7166f4971dc12b21bc863154b94157ae",
+  "error": {
+    "type": "RuntimeError",
+    "message": "CUDA unavailable: use the target Ubuntu host, or explicitly --device cpu"
+  },
+  "finished_at": "2026-12-05T18:09:35.751460+00:00"
+}

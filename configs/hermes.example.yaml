@@ -1,0 +1,8 @@
+# Documentation-only M0 preparation. Do not replace an existing user config.
+# No MCP server exists until M3; see docs/hermes.md.
+model:
+  default: qwen3.5:4b
+  provider: custom
+  base_url: http://127.0.0.1:11434/v1
+  context_length: 64000
+mcp_servers: {}

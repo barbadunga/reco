@@ -1,0 +1,26 @@
+[
+  {
+    "product_id": "820399", "source": "hhv", "url": "https://www.hhv.de/en/clothing/item/carhartt-wip-s-s-chase-t-shirt-black-gold-820399",
+    "title": "S/S Chase T-Shirt", "brand": "Carhartt WIP", "category": "t-shirts",
+    "description": "Short-sleeve crewneck with a small embroidered chest logo.",
+    "price": 39.95, "currency": "EUR", "sizes": null,
+    "color": "Black / Gold", "material": "cotton", "fit": "relaxed",
+    "images": [], "snapshot_at": "2026-12-05T00:00:00Z"
+  },
+  {
+    "product_id": "820407", "source": "hhv", "url": "https://www.hhv.de/en/clothing/item/carhartt-wip-l-s-chase-t-shirt-black-gold-820407",
+    "title": "L/S Chase T-Shirt", "brand": "Carhartt WIP", "category": "long-sleeves",
+    "description": "Long-sleeve crewneck with cuffed sleeves and an embroidered chest logo.",
+    "price": 44.95, "currency": "EUR", "sizes": null,
+    "color": "Black / Gold", "material": "cotton", "fit": "relaxed",
+    "images": [], "snapshot_at": "2026-12-05T00:00:00Z"
+  },
+  {
+    "product_id": "459177", "source": "hhv", "url": "https://www.hhv.de/en/clothing/item/carhartt-wip-simple-pant-denison-twill-black-rinsed-459177",
+    "title": "Simple Pant Denison Twill", "brand": "Carhartt WIP", "category": "pants",
+    "description": "Five-pocket trousers with a zip closure and reinforced seams.",
+    "price": 49.47, "currency": "EUR", "sizes": null,
+    "color": "Black Rinsed", "material": "65% polyester, 35% cotton", "fit": "regular with tapered legs",
+    "images": [], "snapshot_at": "2026-12-05T00:00:00Z"
+  }
+]
